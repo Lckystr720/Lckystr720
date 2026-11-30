@@ -65,8 +65,8 @@ Explore my repositories to see my development work:
 
 <p align="center">
   <img
-    src="https://ghstats.dev/api/card?username=Lckystr720&show_icons=true&hide_border=true&theme=transparent"
-    alt="GitHub Statistics"
+    src="./profile/stats-detailed.svg"
+    alt="Detailed GitHub Statistics"
   />
 </p>
 
